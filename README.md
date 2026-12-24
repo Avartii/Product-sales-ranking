@@ -57,3 +57,11 @@ To start again, run everything from file 01.
 | Water Bottle | 225,000 | 10 | 25 | 6 |
 
 Laptop earns the most money, but Backpack is growing the fastest.
+
+## Charts
+
+These charts show the result of `06_final_ranking.sql`. The number before each product is its rank.
+
+![Bar chart of products ranked by total revenue](images/revenue_ranking.png)
+
+![Bar chart of products ranked by sales growth from 2024 to 2025](images/growth_ranking.png)
